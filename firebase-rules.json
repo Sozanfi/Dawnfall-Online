@@ -1,0 +1,11 @@
+{
+  "rules": {
+    "dawnfall_rooms": {
+      "$roomId": {
+        ".read": true,
+        ".write": true,
+        ".validate": "$roomId.length >= 4 && $roomId.length <= 12"
+      }
+    }
+  }
+}
